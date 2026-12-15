@@ -68,6 +68,18 @@ cd data && python parser.py && python merger.py && cd ..
 
 Python · PyTorch · scikit-learn · pandas · NumPy · PostgreSQL · Jupyter
 
+## Citation
+
+```bibtex
+@article{rak2026sequential,
+  title   = {Sequential web user classification from system logs using BiLSTM and TCN},
+  author  = {Rak, Tomasz and Gre{\'n}, Piotr and Charytanowicz, Ma{\l}gorzata},
+  journal = {Scientific Reports},
+  year    = {2026},
+  doi     = {10.1038/s41598-026-69324-6}
+}
+```
+
 ## Author
 
 **Piotr Greń**. Co-authors of the paper: Tomasz Rak, Małgorzata Charytanowicz (Rzeszów University of Technology).
