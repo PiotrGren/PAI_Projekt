@@ -1,5 +1,16 @@
 # Sequential Web User Classification from System Logs (BiLSTM vs. TCN)
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/k--modes-6C757D" alt="k-modes">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white" alt="Jupyter">
+</p>
+
 Code and data pipeline behind the paper:
 
 > T. Rak, **P. Greń**, M. Charytanowicz, *Sequential web user classification from system logs using BiLSTM and TCN*, **Scientific Reports**, 2026. [doi:10.1038/s41598-026-69324-6](https://doi.org/10.1038/s41598-026-69324-6)
